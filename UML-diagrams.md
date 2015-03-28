@@ -1,2 +1,9 @@
 # Use Case
+![Main](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/main.png)
+![C code for SDL](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/c-code.png)
+![Binary intropection for SDL](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/binary-introspection.png)
+![C++/Qt plugin for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/cpp-qt-plugin.png)
+![QML code for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/qml-code.png)
+
 # Component
+![Components](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/components.png)
