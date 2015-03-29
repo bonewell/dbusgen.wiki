@@ -14,7 +14,9 @@
 ### QML code for HMI
 ![QML code for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/qml-code.png)
 
-### HMI adapter (HMI Protocol component)
-![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/hmi-adapter.png)
 # Component
 ![Components](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/components.png)
+
+# Class
+### HMI adapter (HMI Protocol component)
+![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/hmi-adapter.png)
