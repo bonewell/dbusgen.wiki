@@ -18,6 +18,9 @@
 ![Components](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/components.png)
 
 # Class
+### Relationships
+![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/main.png)
+
 ### Terms of HMI protocol (HMI Protocol component)
 ![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/terms.png)
 
