@@ -9,7 +9,7 @@
 ![Binary introspection for SDL](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/binary-introspection.png)
 
 ### C++/Qt plugin for HMI
-![C++/Qt plugin for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/cpp-qt-plugin.png)
+![C++/Qt plugin for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/cppqt-plugin.png)
 
 ### QML code for HMI
 ![QML code for HMI](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/qml-code.png)
@@ -18,5 +18,8 @@
 ![Components](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/components.png)
 
 # Class
-### HMI adapter (HMI Protocol component)
-![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/hmi-adapter.png)
+### Terms of HMI protocol (HMI Protocol component)
+![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/terms.png)
+
+### Protocol (HMI Protocol component)
+![HMI Adapter](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/protocol.png)
