@@ -1,6 +1,6 @@
 # Use Case
 ### Main
-![Main](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/main.png)
+![Main](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/use-cases.png)
 
 ### C code for SDL
 ![C code for SDL](https://github.com/bonewell/dbusgen/blob/feature/uml/uml/c-code.png)
