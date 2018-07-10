@@ -26,3 +26,5 @@
 
 ### Protocol (HMI Protocol component)
 ![HMI Adapter](https://github.com/bonewell/dbusgen/blob/develop/uml/protocol.png)
+
+-- test --
