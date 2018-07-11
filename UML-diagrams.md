@@ -1,30 +1,28 @@
 # Use Case
 ### Main
-![Main](https://github.com/bonewell/dbusgen/blob/develop/uml/use-cases.png)
+![Main](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/use-cases.puml)
 
 ### C code for SDL
-![C code for SDL](https://github.com/bonewell/dbusgen/blob/develop/uml/c-code.png)
+![C code for SDL](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/c-code.puml)
 
 ### Binary introspection for SDL
-![Binary introspection for SDL](https://github.com/bonewell/dbusgen/blob/develop/uml/binary-introspection.png)
+![Binary introspection for SDL](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/binary-introspection.puml)
 
 ### C++/Qt plugin for HMI
-![C++/Qt plugin for HMI](https://github.com/bonewell/dbusgen/blob/develop/uml/cpp-plugin.png)
+![C++/Qt plugin for HMI](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/cpp-plugin.puml)
 
 ### QML code for HMI
-![QML code for HMI](https://github.com/bonewell/dbusgen/blob/develop/uml/qml-code.png)
+![QML code for HMI](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/qml-code.puml)
 
 # Component
-![Components](https://github.com/bonewell/dbusgen/blob/develop/uml/components.png)
+![Components](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/components.puml)
 
 # Class
 ### Relationships
-![HMI Adapter](https://github.com/bonewell/dbusgen/blob/develop/uml/main.png)
+![HMI Adapter](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/main.puml)
 
 ### Terms of HMI protocol (HMI Protocol component)
-![HMI Adapter](https://github.com/bonewell/dbusgen/blob/develop/uml/terms.png)
+![HMI Adapter](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/terms.puml)
 
 ### Protocol (HMI Protocol component)
-![HMI Adapter](https://github.com/bonewell/dbusgen/blob/develop/uml/protocol.png)
-
--- test --
+![HMI Adapter](http://www.plantuml.com/plantuml/proxy?src=https://github.com/bonewell/dbusgen/blob/develop/uml/protocol.puml)
